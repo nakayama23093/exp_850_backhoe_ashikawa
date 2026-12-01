@@ -31,7 +31,7 @@ if __name__ == '__main__':
     dem = np.squeeze(obs['terrain'])
     plt.imshow(dem)
     plt.show()
-
+#test
     volume = np.sum(obs['terrain']) * 0.2 * 0.2
     print(f"sum:{volume}")
 
