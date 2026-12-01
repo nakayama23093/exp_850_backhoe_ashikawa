@@ -1,0 +1,22 @@
+sensor_internal_delay,0.072582402766957, 
+sensor_interval,0.031963205337525,
+parent_save_dir,./log,
+current_save_dir,./log/2024_1009_1615/,
+current_attachment,shovel,# g
+bucket_attach_X,160.2, #blade attachment position(x)
+bucket_attach_Y,-403.8, #blade attachment position(y)
+bucket_attach_Z,460.2, #blade attachment position(z)
+bucket_attach_yaw,0,
+shovel_attach_X,11.5,
+shovel_attach_Y,-407.1,
+shovel_attach_Z,458.8,
+shovel_attach_yaw,0,
+big_blade_attach_X,-147.7,
+big_blade_attach_Y,-407.6,
+big_blade_attach_Z,459.3,
+big_blade_attach_yaw,0,
+pile_motion_offset_X,-66, 
+pile_motion_offset_Y,-2, 
+mound_edge_offset_X,-7,  # if you use soil of No.8,offset_X=-4.5  ## default is about -7
+mound_edge_offset_Y,3, 
+astra2_offset_Z,-0.05, # astra2

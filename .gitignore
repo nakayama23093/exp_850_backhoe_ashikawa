@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+build/
+
+# Logs (OrbbecSDK logs are >100MB)
+Log/
+*.log
+
+# Large media / wandb
+*.webm
+wandb/
+
+# Broken nested git checkout of third-party pybind11 (install via pip/submodule)
+bullenv/cpplib/pybind11/

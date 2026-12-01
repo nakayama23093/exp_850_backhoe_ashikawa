@@ -1,0 +1,21 @@
+projection_enable, 0, 1で有効, 0で無効
+fig_background, black, フィギュアの背景色
+ax_x, -0.116, 軸のX座標
+ax_y, -0.066, 軸のY座標
+ax_scale, 1.29, 軸のスケール
+ax_background, black, 軸の背景色
+show_marker, 0, マーカーを表示するかどうか 1で表示 0で非表示
+show_area, 1, 目標範囲を表示するかどうか 1で表示 0で非表示
+cmap, plasma_r, カラーマップ（black で黒塗りつぶし）plasma_r/viridis
+view_elev, 55, 視点の高さ(elevation)
+view_azim, 90, 視点の水平角度(azimuth)
+view_roll, -1.5, 視点の回転角度(roll)
+focal_length, 0.342, カメラの焦点距離
+r_range_xmin, -13, レンダリング範囲の最小X
+r_range_xmax, 1, レンダリング範囲の最大X
+r_range_ymin, -8, レンダリング範囲の最小Y
+r_range_ymax, 6.2, レンダリング範囲の最大Y
+plot_markersize, 300, プロットのマーカーサイズ
+plot_markeredgewidth, 5, プロットのマーカーエッジ幅
+area_edge_color, lightgreen, 目標範囲の線の色
+area_line_width, 5, 目標範囲の線の幅
